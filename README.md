@@ -9,9 +9,32 @@
 | **Tipo** | Projeto pessoal |
 | **Tecnologias** | Python, turtle, PyInstaller |
 | **Período** | 11/2022 |
-| **Como rodar** | `python coracao.py`. |
+| **Como rodar** | `python src/coracao.py`. Para gerar o executável: `pyinstaller coracao.spec`. |
 | **Decisão (revisão 2026)** | Arquivar. |
 <!-- ficha-fase0:fim -->
+
+<!-- estrutura:inicio -->
+## Estrutura
+
+```text
+Coracao/
+├── src/coracao.py     # desenho com turtle
+├── assets/coracao.png # imagem do resultado
+├── coracao.spec       # configuração do PyInstaller
+├── doc/
+└── README.md
+```
+
+## Como rodar
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate          # no Linux ou macOS: source .venv/bin/activate
+pip install -r requirements.txt
+python src/coracao.py
+pyinstaller coracao.spec     # gera dist/coracao.exe
+```
+<!-- estrutura:fim -->
 
 ---
 

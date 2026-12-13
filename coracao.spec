@@ -5,7 +5,7 @@ block_cipher = None
 
 
 a = Analysis(
-    ['coracao.py'],
+    ['src/coracao.py'],
     pathex=[],
     binaries=[],
     datas=[],
