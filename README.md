@@ -1,5 +1,20 @@
 # Coração com python
 
+<!-- ficha-fase0:inicio -->
+## Ficha do projeto
+
+| | |
+| --- | --- |
+| **O que é** | Desenho animado de um coração com turtle, empacotável como `.exe` com PyInstaller. |
+| **Tipo** | Projeto pessoal |
+| **Tecnologias** | Python, turtle, PyInstaller |
+| **Período** | 11/2022 |
+| **Como rodar** | `python coracao.py`. |
+| **Decisão (revisão 2026)** | Arquivar. |
+<!-- ficha-fase0:fim -->
+
+---
+
 - Rode o script de teste logo apos crie o seu ponto .exe pra ele abrir
 
 ```
